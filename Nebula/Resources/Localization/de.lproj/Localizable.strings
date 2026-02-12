@@ -1,0 +1,20 @@
+/* 
+  Localizable.strings
+  Nebula
+
+  Created by Marvin Lee Kobert on 30.05.23.
+  
+*/
+
+
+// TODO: Remove all placeholder text and replace it with the actual text for the app.
+// Indicators (Placeholder)
+"fakeNewsIndicator.layout.title" = "Aufmerksamkeitserregendes Layout";
+"fakeNewsIndicator.layout.informationText" = "Durch Farben, Großschreibung oder Emojis soll Aufmerksamkeit erreicht werden. Es wirkt unseriös.";
+"fakeNewsIndicator.layout.buttonTitle" = "Details ansehen";
+"fakeNewsIndicator.content.title" = "Inhalt und Thema";
+"fakeNewsIndicator.content.informationText" = "Der Inhalt und das Thema des Artikels wirken unglaubwürdig oder enthalten irreführende Informationen. Überprüfen Sie für genaue Details.";
+"fakeNewsIndicator.content.buttonTitle" = "Details ansehen";
+"fakeNewsIndicator.emoji.title" = "Exzessiver Gebrauch von Emojis";
+"fakeNewsIndicator.emoji.informationText" = "Der Artikel verlässt sich stark auf Emojis, was auf einen Mangel an ernsthaftem Inhalt hindeuten kann. Bewerten Sie weiter für genaue Informationen.";
+"fakeNewsIndicator.emoji.buttonTitle" = "Details ansehen";

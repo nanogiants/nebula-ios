@@ -1,0 +1,3 @@
+[submodule "Nebula-shared"]
+	path = Nebula-shared
+	url = git@github.com:nanogiants/nebula-kmm.git
